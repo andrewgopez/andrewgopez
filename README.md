@@ -9,7 +9,7 @@
 </p>
 
 # 💫 About Me:
-🔭 **I’m currently working on**: personal web projects and projects for others.<br>🌱 **I’m currently learning**: LaTeX and more advanced web development concepts.<br>💬 **Ask me about:** anything you want!<br>⚡ **Fun fact**: I am currently learning Spanish and Italian on Duolingo.
+🔭 **I’m currently working on**: personal web projects and projects for others.<br>🌱 **I’m currently learning**: LaTeX, Python, and more advanced web development concepts.<br>💬 **Ask me about:** anything you want!<br>⚡ **Fun fact**: I am currently learning Spanish and Italian on Duolingo.
 
 
 # 💻 Tech Stack:
